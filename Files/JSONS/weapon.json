@@ -1,0 +1,121 @@
+{
+  "_comment": "JSONS/weapon.json",
+  "astartes grenade launcher": {
+    "frag": {
+      "stats": {
+        "R": 24, "A": "D3", "WS/BS": 3,
+        "S": 4, "AP": 0, "D": 1
+      },
+      "keywords": [
+        "BLAST"
+      ]
+    },
+    "krak": {
+      "stats": {
+        "R": 24, "A": 1, "WS/BS": 3,
+        "S": 9, "AP": -2, "D": "D3"
+      },
+      "keywords": []
+    }
+  },
+  "heavy bolt pistol": {
+    "default": {
+      "stats": {
+        "R": 18, "A": 1, "WS/BS": 3,
+        "S": 4, "AP": -1, "D": 1
+      },
+      "keywords": ["PISTOL"]
+    }
+  },
+  "bolt pistol": {
+    "default": {
+    "stats": {
+      "R": 12, "A": 1, "WS/BS": 3,
+      "S": 4, "AP": 0, "D": 1
+    },
+    "keywords": ["PISTOL"]
+    }
+  },
+  "bolt rifle": {
+    "default": {
+      "stats": {
+        "R": 24, "A": 2, "WS/BS": 3,
+        "S": 4, "AP": -1, "D": 1
+      },
+      "keywords": [
+        "ASSAULT",
+        "HEAVY"
+      ]
+    }
+  },
+  "hand flamer": {
+    "default": {
+    "stats": {
+      "R": 12, "A": "D6", "WS/BS": null,
+      "S": 3, "AP": 0, "D": 1
+    },
+    "keywords": ["IGNORES COVER", "PISTOL", "TORRENT"]
+    }
+  },
+  "plasma pistol": {
+    "standard": {
+      "stats": {
+        "R": 12, "A": 1, "WS/BS": 3,
+        "S": 7, "AP": -2, "D": 1
+      },
+      "keywords": ["PISTOL"]
+    },
+    "supercharge": {
+      "stats": {
+        "R": 12, "A": 1, "WS/BS": 3,
+        "S": 8, "AP": -3, "D": 2
+      },
+      "keywords": ["HAZARDOUS", "PISTOL"]
+    }
+  },
+  "astartes chainsword": {
+    "default": {
+    "stats": {
+      "R": "Melee", "A": 5, "WS/BS": 3,
+      "S": 4, "AP": -1, "D": 1
+    },
+    "keywords": []
+    }
+  },
+  "close combat weapon": {
+    "default": {
+    "stats": {
+      "R": "Melee", "A": 3, "WS/BS": 3,
+      "S": 4, "AP": 0, "D": 1
+    },
+    "keywords": []
+    }
+  },
+  "power fist": {
+    "default": {
+    "stats": {
+      "R": "Melee", "A": 3, "WS/BS": 3,
+      "S": 8, "AP": -2, "D": 2
+    },
+    "keywords": []
+    }
+  },
+  "power weapon": {
+    "default": {
+    "stats": {
+      "R": "Melee", "A": 3, "WS/BS": 3,
+      "S": 5, "AP": -2, "D": 1
+    },
+    "keywords": []
+    }
+  },
+  "thunder hammer": {
+    "default": {
+    "stats": {
+      "R": "Melee", "A": 3, "WS/BS": 4,
+      "S": 8, "AP": -2, "D": 2
+    },
+    "keywords": ["DEVASTATING WOUNDS"]
+    }
+  }
+}

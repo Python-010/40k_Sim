@@ -1,0 +1,73 @@
+{
+  "_comment": "JSONS/unit.json",
+  "assault intercessor": {
+    "abilities": ["shock assault"],
+    "Points": [75, 150],
+    "Squad Size": [5, 10],
+    "stats": {
+      "M": 6, "T": 4, "SV": 3,
+      "W": 2, "LD": 6, "OC": 2,
+      "invul": null, "base": 32
+    },
+    "faction_keywords": ["ADEPTUS ASTARTES"],
+    "unit_keywords": ["INFANTRY", "BATTLELINE", "GRENADES",
+      "IMPERIUM", "TACTICUS", "ASSAULT INTERCESSOR SQUAD"],
+    "loadout": [
+      ["heavy bolt pistol"],
+      ["astartes chainsword"]
+    ],
+    "other_datasheets": [
+      {
+        "cap": 1,
+        "role": "sergeant",
+        "stats": null,
+        "loadout": [
+          ["heavy bolt pistol", "hand flamer", "plasma pistol"],
+          ["astartes chainsword", "power fist", "power weapon", "thunder hammer"]
+        ]
+      }
+    ],
+    "swaps": []
+  },
+  "intercessor": {
+    "abilities": ["objective secured", "target elimination"],
+    "Points": [80, 160],
+    "Squad Size": [5, 10],
+    "stats": {
+      "M": 6, "T": 4, "SV": 3,
+      "W": 2, "LD": 6, "OC": 2,
+      "invul": null, "base": 32
+    },
+    "faction_keywords": ["ADEPTUS ASTARTES"],
+    "unit_keywords": ["INFANTRY", "BATTLELINE", "GRENADES",
+      "IMPERIUM", "TACTICUS", "INTERCESSOR SQUAD"],
+    "loadout": [
+      ["bolt pistol"],
+      ["bolt rifle"],
+      ["close combat weapon"]
+    ],
+    "other_datasheets": [
+      {
+        "cap": 1,
+        "role": "sergeant",
+        "stats": null,
+        "loadout": [
+          ["bolt pistol"],
+          ["bolt rifle", "astartes chainsword", "hand flamer", "plasma pistol", "power weapon"],
+          ["close combat weapon", "astartes chainsword", "power fist", "power weapon", "thunder hammer"]
+        ]
+      }
+    ],
+    "swaps": [
+      {
+        "cap": [1,2],
+        "role": null,
+        "loadout": [
+          ["bolt rifle"],
+          [["bolt rifle"],["astartes grenade launcher"]],
+          0
+        ]
+      }
+    ]
+  }
+}

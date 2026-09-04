@@ -1,0 +1,20 @@
+{
+  "_comment": "JSONS/id.json",
+  "units": [
+    "assault intercessor",
+    "intercessor"
+  ],
+  "weapons": [
+    "astartes grenade launcher",
+    "heavy bolt pistol",
+    "bolt pistol",
+    "bolt rifle",
+    "hand flamer",
+    "plasma pistol",
+    "astartes chainsword",
+    "close combat weapon",
+    "power fist",
+    "power weapon",
+    "thunder hammer"
+  ]
+}
