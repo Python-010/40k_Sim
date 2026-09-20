@@ -1,18 +1,35 @@
 # engine.py
-import json
+import json, ui
 
 def select(choices):
-    answer = None
     if len(choices) > 1:
-        while answer not in range(len(choices)):
-            try:
-                answer = int(input(f"Choose one of the following by typing a list index "
-                                   f"({", ".join(list(map(str, range(len(choices)))))}): {choices}\n"))
-            except ValueError:
-                pass
+        selection_window = ui.ctk.CTkToplevel(ui.main_window)
+        selection_window.geometry("300x200")
+        selection_window.title("Selection")
+        selection_window.focus()
+
+        selected_value = None
+        selections = [str(x) for x in list(choices)]
+        optionmenu = ui.ctk.CTkOptionMenu(selection_window, values=selections)
+        optionmenu.set(selections[0])
+        optionmenu.pack()
+
+        def button_event():
+            nonlocal selected_value
+            chosen = optionmenu.get()
+            selected_value = choices[selections.index(chosen)]
+            selection_window.quit()
+        button = ui.ctk.CTkButton(selection_window, text="Confirm", command=button_event)
+        button.pack()
+
+        selection_window.mainloop()
+        selection_window.destroy()
     else:
-        answer = 0
-    return choices[answer]
+        try:
+            selected_value = choices[0]
+        except IndexError:
+            selected_value = None
+    return selected_value
 
 def write(data, names, filename):
     with open(f"JSONS/{filename}.json", "r") as file:
